@@ -1,0 +1,950 @@
+autostart = False
+version = 0.8.6
+[127.0.0.1:7202]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10201
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R5]]
+        console = 2105
+        aux = 2505
+        cnfg = configs\R5.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R11 f1/0
+        f1/1 = R12 f1/0
+        slot2 = PA-2FE-TX
+        f2/0 = SW2 1
+        f2/1 = SW3 1
+        x = -386.146116534
+        y = -426.025766454
+        z = 1.0
+    [[ROUTER R6]]
+        console = 2106
+        aux = 2506
+        cnfg = configs\R6.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW3 2
+        f1/1 = SW4 1
+        x = -63.0922926645
+        y = -565.197339329
+        z = 1.0
+    [[ETHSW SW3]]
+        1 = access 1 R5 f2/1
+        2 = access 1 R6 f1/0
+        3 = access 1 R7 f1/0
+        4 = access 1 R8 f1/0
+        x = -242.646116534
+        y = -424.025766454
+        z = 1.0
+    [[ETHSW SW2]]
+        1 = access 1 R5 f2/0
+        2 = access 1 R3 f1/0
+        3 = access 1 R4 f1/0
+        x = -558.646116534
+        y = -414.025766454
+        z = 1.0
+    [[ETHSW SW4]]
+        1 = access 1 R6 f1/1
+        2 = access 1 R9 f1/0
+        3 = access 1 R10 f1/0
+        x = 146.390463393
+        y = -560.611552892
+        z = 1.0
+[127.0.0.1:7203]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10301
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R7]]
+        console = 2107
+        aux = 2507
+        cnfg = configs\R7.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW3 3
+        x = -6.48898174909
+        y = -442.40396116
+        z = 1.0
+        hx = 19.5
+        hy = -27.0
+    [[ROUTER R8]]
+        console = 2108
+        aux = 2508
+        cnfg = configs\R8.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW3 4
+        f1/1 = SW9 1
+        x = -1.0922926645
+        y = -303.197339329
+        z = 1.0
+    [[ETHSW SW9]]
+        1 = access 1 R8 f1/1
+        2 = access 1 R26 f1/0
+        3 = access 1 R27 f1/0
+        x = 194.390463393
+        y = -292.611552892
+        z = 1.0
+        hx = 12.0
+        hy = -16.5147186258
+[127.0.0.1:7200]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10001
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R1]]
+        console = 2101
+        aux = 2501
+        cnfg = configs\R1.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW1 2
+        x = -1113.51621103
+        y = -576.915355462
+        z = 1.0
+    [[ROUTER R2]]
+        console = 2102
+        aux = 2502
+        cnfg = configs\R2.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW1 3
+        x = -1107.51621103
+        y = -408.915355462
+        z = 1.0
+[127.0.0.1:7201]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10101
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R4]]
+        console = 2104
+        aux = 2504
+        cnfg = configs\R4.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW2 3
+        x = -720.146116534
+        y = -336.025766454
+        z = 1.0
+    [[ROUTER R3]]
+        console = 2103
+        aux = 2503
+        cnfg = configs\R3.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW2 2
+        f1/1 = SW1 1
+        x = -726.146116534
+        y = -502.025766454
+        z = 1.0
+    [[ETHSW SW1]]
+        1 = access 1 R3 f1/1
+        2 = access 1 R1 f1/0
+        3 = access 1 R2 f1/0
+        x = -935.214659029
+        y = -487.783125767
+        z = 1.0
+[127.0.0.1:7206]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10601
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R18]]
+        console = 2118
+        aux = 2518
+        cnfg = configs\R18.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW5 2
+        x = -900.596910023
+        y = -236.368912205
+        z = 1.0
+    [[ROUTER R19]]
+        console = 2119
+        aux = 2519
+        cnfg = configs\R19.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW5 3
+        f1/1 = SW6 1
+        x = -871.040560836
+        y = -109.197339329
+        z = 1.0
+[127.0.0.1:7207]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10701
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R20]]
+        console = 2120
+        aux = 2520
+        cnfg = configs\R20.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW6 2
+        x = -1228.53069171
+        y = -174.97222312
+        z = 1.0
+    [[ROUTER R21]]
+        console = 2121
+        aux = 2521
+        cnfg = configs\R21.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW6 3
+        x = -1222.7733324
+        y = -28.9722231204
+        z = 1.0
+    [[ETHSW SW6]]
+        1 = access 1 R19 f1/1
+        2 = access 1 R20 f1/0
+        3 = access 1 R21 f1/0
+        x = -1053.09691002
+        y = -100.368912205
+        z = 1.0
+[127.0.0.1:7204]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10401
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R10]]
+        console = 2110
+        aux = 2510
+        cnfg = configs\R10.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW4 3
+        x = 380.234859579
+        y = -514.611552892
+        z = 1.0
+    [[ROUTER R9]]
+        console = 2109
+        aux = 2509
+        cnfg = configs\R9.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW4 2
+        x = 368.234859579
+        y = -638.611552892
+        z = 1.0
+[127.0.0.1:7205]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10501
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R12]]
+        console = 2112
+        aux = 2512
+        cnfg = configs\R12.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f1/1
+        f1/1 = R11 f1/1
+        slot2 = PA-2FE-TX
+        f2/0 = SW8 1
+        x = -157.251672231
+        y = -204.954698642
+        z = 1.0
+        hx = 6.0
+        hy = -31.0
+    [[ROUTER R11]]
+        console = 2111
+        aux = 2511
+        cnfg = configs\R11.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = R5 f1/0
+        f1/1 = R12 f1/1
+        slot2 = PA-2FE-TX
+        f2/0 = SW5 1
+        f2/1 = SW7 1
+        x = -508.04789885
+        y = -197.84428765
+        z = 1.0
+    [[ETHSW SW8]]
+        1 = access 1 R12 f2/0
+        2 = access 1 R24 f1/0
+        3 = access 1 R25 f1/0
+        x = -151.089767348
+        y = -79.5404850804
+        z = 1.0
+    [[ETHSW SW7]]
+        1 = access 1 R11 f2/1
+        2 = access 1 R22 f1/0
+        3 = access 1 R23 f1/0
+        x = -509.273533532
+        y = -57.1973393294
+        z = 1.0
+        hx = 12.9115934317
+        hy = -23.5857864376
+    [[ETHSW SW5]]
+        1 = access 1 R11 f2/0
+        2 = access 1 R18 f1/0
+        3 = access 1 R19 f1/0
+        x = -694.528367528
+        y = -190.611552892
+        z = 1.0
+        hx = 14.8284271247
+        hy = -12.2720779386
+[127.0.0.1:7208]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10801
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW10]]
+        1 = access 1 R22 f1/1
+        2 = access 1 R28 f1/0
+        3 = access 1 R29 f1/0
+        x = -602.646116534
+        y = 137.974233545
+        z = 1.0
+    [[ROUTER R23]]
+        console = 2123
+        aux = 2523
+        cnfg = configs\R23.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW7 3
+        x = -388.146116534
+        y = -6.02576645461
+        z = 1.0
+    [[ROUTER R22]]
+        console = 2122
+        aux = 2522
+        cnfg = configs\R22.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW7 2
+        f1/1 = SW10 1
+        x = -598.146116534
+        y = 3.97423354539
+        z = 1.0
+[127.0.0.1:7216]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 11601
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R38]]
+        console = 2138
+        aux = 2538
+        cnfg = configs\R38.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW15 2
+        x = 80.8777311269
+        y = 504.627313994
+        z = 1.0
+    [[ROUTER R39]]
+        console = 2139
+        aux = 2539
+        cnfg = configs\R39.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW15 3
+        x = 329.16533125
+        y = 510.292756694
+        z = 1.0
+[127.0.0.1:7213]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 11301
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW15]]
+        1 = access 1 R33 f1/1
+        2 = access 1 R38 f1/0
+        3 = access 1 R39 f1/0
+        x = 125.149638496
+        y = 361.73766581
+        z = 1.0
+    [[ETHSW SW16]]
+        1 = access 1 R33 f2/0
+        2 = access 1 R41 f1/0
+        3 = access 1 R40 f1/0
+        x = 272.750853086
+        y = 209.731592859
+        z = 1.0
+        hx = 6.5
+        hy = -9.4436508139
+    [[ROUTER R32]]
+        console = 2132
+        aux = 2532
+        cnfg = configs\R32.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW12 2
+        x = -62.1461165337
+        y = 221.974233546
+        z = 1.0
+    [[ROUTER R33]]
+        console = 2133
+        aux = 2533
+        cnfg = configs\R33.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW12 3
+        f1/1 = SW15 1
+        slot2 = PA-2FE-TX
+        f2/0 = SW16 1
+        x = 121.250853086
+        y = 207.731592859
+        z = 1.0
+[127.0.0.1:7209]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 10901
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW11]]
+        1 = access 1 R24 f1/1
+        2 = access 1 R30 f1/0
+        3 = access 1 R31 f1/0
+        x = -240.646116534
+        y = 125.974233545
+        z = 1.0
+        hx = 2.98957559906
+        hy = -22.5748770863
+    [[ETHSW SW12]]
+        1 = access 1 R25 f1/1
+        2 = access 1 R32 f1/0
+        3 = access 1 R33 f1/0
+        x = 6.22394115142
+        y = 122.317379296
+        z = 1.0
+    [[ROUTER R25]]
+        console = 2125
+        aux = 2525
+        cnfg = configs\R25.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW8 3
+        f1/1 = SW12 1
+        x = 3.69450389992
+        y = -3.43998001701
+        z = 1.0
+    [[ROUTER R24]]
+        console = 2124
+        aux = 2524
+        cnfg = configs\R24.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW8 2
+        f1/1 = SW11 1
+        x = -242.22050867
+        y = -6.89353675971
+        z = 1.0
+[127.0.0.1:7212]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 11201
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW14]]
+        1 = access 1 R30 f1/1
+        2 = access 1 R36 f1/0
+        3 = access 1 R37 f1/0
+        x = -310.247331124
+        y = 361.980306497
+        z = 1.0
+        hx = 10.5
+        hy = -29.0
+    [[ROUTER R30]]
+        console = 2130
+        aux = 2530
+        cnfg = configs\R30.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW11 2
+        f1/1 = SW14 1
+        x = -308.146116534
+        y = 223.974233546
+        z = 1.0
+    [[ROUTER R31]]
+        console = 2131
+        aux = 2531
+        cnfg = configs\R31.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW11 3
+        x = -149.175553785
+        y = 223.974233546
+        z = 1.0
+[127.0.0.1:7210]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 11001
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R27]]
+        console = 2127
+        aux = 2527
+        cnfg = configs\R27.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW9 3
+        x = 388.044792325
+        y = -232.611552892
+        z = 1.0
+    [[ROUTER R26]]
+        console = 2126
+        aux = 2526
+        cnfg = configs\R26.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW9 2
+        x = 386.044792325
+        y = -366.611552892
+        z = 1.0
+        hx = 5.20662183083
+        hy = -26.3966890846
+[127.0.0.1:7211]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 11101
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ETHSW SW13]]
+        1 = access 1 R28 f1/1
+        2 = access 1 R34 f1/0
+        3 = access 1 R35 f1/0
+        x = -696.247331124
+        y = 353.980306497
+        z = 1.0
+        hx = -19.5412829818
+        hy = -28.3966890846
+    [[ROUTER R29]]
+        console = 2129
+        aux = 2529
+        cnfg = configs\R29.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW10 3
+        x = -490.146116534
+        y = 204.842003851
+        z = 1.0
+    [[ROUTER R28]]
+        console = 2128
+        aux = 2528
+        cnfg = configs\R28.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW10 2
+        f1/1 = SW13 1
+        x = -688.146116534
+        y = 215.974233546
+        z = 1.0
+[127.0.0.1:7215]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 11501
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R36]]
+        console = 2136
+        aux = 2536
+        cnfg = configs\R36.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW14 2
+        x = -429.618646006
+        y = 509.417625937
+        z = 1.0
+    [[ROUTER R37]]
+        console = 2137
+        aux = 2537
+        cnfg = configs\R37.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW14 3
+        x = -182.908477323
+        y = 509.952617668
+        z = 1.0
+[127.0.0.1:7217]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 11701
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R40]]
+        console = 2140
+        aux = 2540
+        cnfg = configs\R40.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW16 3
+        x = 425.988490022
+        y = 306.0021252
+        z = 1.0
+    [[ROUTER R41]]
+        console = 2141
+        aux = 2541
+        cnfg = configs\R41.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW16 2
+        x = 417.589704612
+        y = 133.996052248
+        z = 1.0
+[127.0.0.1:7214]
+    workingdir = C:\Users\Bakht\AppData\Local\Temp
+    udp = 11401
+    [[7200]]
+        image = C:\Users\Bakht\Downloads\gns\c7200-a3jk9s-mz.124-25g.image
+        ram = 128
+        sparsemem = True
+        ghostios = True
+    [[ROUTER R34]]
+        console = 2134
+        aux = 2534
+        cnfg = configs\R34.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW13 2
+        x = -920.24328375
+        y = 505.630104695
+        z = 1.0
+    [[ROUTER R35]]
+        console = 2135
+        aux = 2535
+        cnfg = configs\R35.cfg
+        slot1 = PA-2FE-TX
+        f1/0 = SW13 3
+        x = -664.599558503
+        y = 506.433748466
+        z = 1.0
+[GNS3-DATA]
+    configs = configs
+    m11 = 0.624525910595
+    m22 = 0.624525910595
+    width = 3000
+    height = 1500
+    [[NOTE 1]]
+        text = "200.0.0.96/29"
+        x = -838.336435092
+        y = 352.396178824
+    [[NOTE 2]]
+        text = "E-155"
+        x = -590.662060649
+        y = 171.245878208
+        color = "#5500ff"
+    [[NOTE 3]]
+        text = "RIP\nE-131"
+        x = -1327.49614128
+        y = -416.222172258
+        color = "#aa0000"
+    [[NOTE 4]]
+        text = "196.0.0.8/30"
+        x = -365.802104231
+        y = -182.515665186
+    [[NOTE 5]]
+        text = "E-133"
+        x = -300.650332872
+        y = 426.377071684
+        color = "#5500ff"
+    [[NOTE 6]]
+        text = "196.0.0.0/30"
+        x = -541.164585966
+        y = -296.664943485
+    [[NOTE 7]]
+        text = "E-131"
+        x = 151.791165643
+        y = 416.935517196
+        color = "#5500ff"
+    [[NOTE 8]]
+        text = "200.0.0.40/29"
+        x = -714.887737928
+        y = -155.157691169
+    [[NOTE 9]]
+        text = "E-130\nE-120"
+        x = -73.7451171523
+        y = 557.255569072
+        color = "#aa0000"
+    [[NOTE 10]]
+        text = "E-145\nE-155"
+        x = -1415.56294374
+        y = -36.7646791362
+        color = "#aa0000"
+    [[NOTE 11]]
+        text = "192.168.130.16/28\n192.168.130.32/28"
+        x = -559.549362277
+        y = 254.87834584
+    [[NOTE 12]]
+        text = "E-145"
+        x = 357.151598459
+        y = 213.069254699
+        color = "#5500ff"
+    [[NOTE 13]]
+        text = "200.0.0.88/29"
+        x = 78.2609543538
+        y = 114.074305333
+    [[NOTE 14]]
+        text = "E-110\nE-170"
+        x = 627.586873353
+        y = -235.406382585
+        color = "#aa0000"
+    [[NOTE 15]]
+        text = "E-170"
+        x = -682.764354781
+        y = 390.007388824
+        color = "#5500ff"
+    [[NOTE 16]]
+        text = "197.145.162.16/29\n197.145.162.24/29"
+        x = -251.811808763
+        y = 554.726592308
+    [[NOTE 17]]
+        text = "200.0.0.8/29"
+        x = -571.345546298
+        y = -379.101256285
+    [[NOTE 18]]
+        text = "199.144.133.32/28\n199.144.133.48/28"
+        x = -1034.12885227
+        y = 551.979959844
+    [[NOTE 19]]
+        text = "200.0.0.32/29"
+        x = 162.545506136
+        y = -261.553971423
+    [[NOTE 20]]
+        text = "200.11.11.0/24\n200.22.22.0/24"
+        x = -1379.84475915
+        y = -190.030664347
+    [[NOTE 21]]
+        text = "200.0.0.16/29"
+        x = -258.321873491
+        y = -388.426877559
+    [[NOTE 22]]
+        text = "E-146"
+        x = 27.3492661084
+        y = 165.187003705
+        color = "#5500ff"
+    [[NOTE 23]]
+        text = "192.168.210.0/24\n192.168.211.0/24"
+        x = 458.684402632
+        y = -234.439546741
+    [[NOTE 24]]
+        text = "200.0.0.24/29"
+        x = 111.616293413
+        y = -517.613211657
+    [[NOTE 25]]
+        text = "E-156"
+        x = -382.77953306
+        y = 253.055161689
+        color = "#aa0000"
+    [[NOTE 26]]
+        text = "\nE-156"
+        x = -349.154026666
+        y = 556.470144154
+        color = "#aa0000"
+    [[NOTE 27]]
+        text = "91.91.0.0/16\n91.92.0.0/16"
+        x = -466.269650113
+        y = 556.620014294
+    [[NOTE 28]]
+        text = "E-145\nE-133"
+        x = -1311.48399537
+        y = -583.533914556
+        color = "#aa0000"
+    [[NOTE 29]]
+        text = "200.0.0.0/29"
+        x = -923.002247806
+        y = -453.642648909
+    [[NOTE 30]]
+        text = "RIP\nE-111"
+        x = 609.973512861
+        y = -377.92966349
+        color = "#aa0000"
+    [[NOTE 31]]
+        text = "E-132"
+        x = -226.502068338
+        y = 170.3377613
+        color = "#5500ff"
+    [[NOTE 32]]
+        text = "196.0.0.4/30"
+        x = -227.209175119
+        y = -296.865953612
+    [[NOTE 33]]
+        text = "RIP\nRIP\nRIP"
+        x = 168.038285967
+        y = 552.451925301
+        color = "#aa0000"
+    [[NOTE 34]]
+        text = "E-191"
+        x = -363.639886558
+        y = -283.983655211
+        color = "#5500ff"
+    [[NOTE 35]]
+        text = "200.0.0.80/29"
+        x = -370.044744919
+        y = 129.831664646
+    [[NOTE 36]]
+        text = "150.50.0.0/16\n150.60.0.0/16\n150.70.0.0/16"
+        x = 33.5203000265
+        y = 552.190372579
+    [[NOTE 37]]
+        text = "E-111"
+        x = -923.002247806
+        y = -540.512706594
+        color = "#5500ff"
+    [[NOTE 38]]
+        text = "190.11.0.0/16\n190.22.0.0/16"
+        x = -1248.60488172
+        y = -584.882526342
+    [[NOTE 39]]
+        text = "172.16.2.0/23\n172.16.4.0/23\n172.16.8.0/23"
+        x = 450.489693575
+        y = -522.939113465
+    [[NOTE 40]]
+        text = "134.134.134.0/24\n134.134.144.0/24"
+        x = 318.76836163
+        y = 547.956320342
+    [[NOTE 41]]
+        text = "E-111/E-131/E-133/E-170\nE-110\nE-156"
+        x = 628.387480649
+        y = -658.172581529
+        color = "#aa0000"
+    [[NOTE 42]]
+        text = "200.0.0.120/29"
+        x = 230.99601909
+        y = 176.909875132
+    [[NOTE 43]]
+        text = "E-120/E-131"
+        x = 641.997804665
+        y = 296.227226115
+        color = "#aa0000"
+    [[NOTE 44]]
+        text = "RIP"
+        x = 160.285340971
+        y = -613.448781457
+        color = "#ff0000"
+    [[NOTE 45]]
+        text = "E-110"
+        x = -545.407226653
+        y = -456.873096287
+        color = "#5500ff"
+    [[NOTE 46]]
+        text = "88.88.0.0/16\n88.89.0.0/16"
+        x = -713.441404426
+        y = 553.955176491
+    [[NOTE 47]]
+        text = "RIP\nE-150"
+        x = 486.679989416
+        y = 545.231277268
+        color = "#aa0000"
+    [[NOTE 48]]
+        text = "200.1.1.0/24\n200.2.2.0/24"
+        x = -1354.38891503
+        y = -37.2955996114
+    [[NOTE 49]]
+        text = "E-150"
+        x = -499.380976838
+        y = -29.1844364942
+        color = "#5500ff"
+    [[NOTE 50]]
+        text = "\nRIP/E-120"
+        x = -595.741073556
+        y = 554.083504646
+        color = "#aa0000"
+    [[NOTE 51]]
+        text = "200.0.0.72/29"
+        x = -739.154484698
+        y = 132.861101897
+    [[NOTE 52]]
+        text = "214.134.121.0/24\n214.144.132.0/24"
+        x = -1071.49467185
+        y = -252.824323052
+    [[NOTE 53]]
+        text = "E-191\nE-150\nE-146"
+        x = 584.354079418
+        y = -524.055677223
+        color = "#aa0000"
+    [[NOTE 54]]
+        text = "200.0.0.112/29"
+        x = -12.4357146659
+        y = 350.579945008
+    [[NOTE 55]]
+        text = "E-190"
+        x = -248.422378554
+        y = -466.571581097
+        color = "#5500ff"
+    [[NOTE 56]]
+        text = "E-156"
+        x = 199.883320718
+        y = -329.19185542
+        color = "#5500ff"
+    [[NOTE 57]]
+        text = "E-120"
+        x = -682.585942203
+        y = -228.172519436
+        color = "#5500ff"
+    [[NOTE 58]]
+        text = "E-190\nE-111"
+        x = -1433.17630423
+        y = -192.867919303
+        color = "#aa0000"
+    [[NOTE 59]]
+        text = "182.56.56.0/24\n182.56.66.0/24"
+        x = 492.625528129
+        y = 124.770698102
+    [[NOTE 60]]
+        text = "200.0.0.48/29"
+        x = -1052.97766585
+        y = -66.3584878034
+    [[NOTE 61]]
+        text = "191.130.0.0/20\n191.130.16.0/20"
+        x = 454.441761945
+        y = -378.689330103
+    [[NOTE 62]]
+        text = "E-191\nRIP"
+        x = -853.536622578
+        y = 553.267714973
+        color = "#aa0000"
+    [[NOTE 63]]
+        text = "192.168.123.32/27\n192.168.124.64/26\n192.168.125.128/25"
+        x = 440.590198639
+        y = -657.28940189
+    [[NOTE 64]]
+        text = "200.0.0.56/29"
+        x = -643.280169852
+        y = -64.7267765814
+    [[NOTE 65]]
+        text = "192.168.19.0/24\n192.168.29.0/24"
+        x = -1272.64651228
+        y = -415.176898857
+    [[NOTE 66]]
+        text = "E-130"
+        x = -136.699507127
+        y = -44.7267765814
+        color = "#5500ff"
+    [[NOTE 67]]
+        text = "E-190\nRIP"
+        x = 641.997804665
+        y = 120.879046111
+        color = "#aa0000"
+    [[NOTE 68]]
+        text = "200.0.0.104/29"
+        x = -440.942424065
+        y = 356.437809385
+    [[NOTE 69]]
+        text = "200.0.0.64/29"
+        x = -76.823329084
+        y = -86.1409901434
+    [[NOTE 70]]
+        text = "190.180.0.0/21\n190.180.8.0/21"
+        x = 500.923808476
+        y = 295.411330726
+    [[NOTE 71]]
+        text = "RIP"
+        x = -1037.55354636
+        y = -149.787743125
+        color = "#ff0000"
